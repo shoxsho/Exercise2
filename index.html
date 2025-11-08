@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- No code outside <head> or <body> -->
+<html>
+<!-- <head> for metadata -->
+<title>Demo!</title>
+<meta charset="UTF=8">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="use-credentials">
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100;0,700;1,100;1,700&display=swap"
+    rel="stylesheet" />
+
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+<head>
+
+</head>
+<!-- <body> for visible elements -->
+
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <span class="logo-sm">Museum of</span>
+            <span class="logo-lg">ME</span>
+        </a>
+        <nav>
+            <ul class="primary-nav">
+                <li><a href="currentstats.html">current stats</a></li>
+                <li><a href="archive.html">archive</a></li>
+                <li><a href="logs.html">logs</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main>
+
+        <section class="purple">
+            <div class="wrapper">
+                <h2>Frequently Used Items</h2>
+                <div class="grid-half">
+                    <div>
+                        <model-viewer alt="slippers" src="assets/slippers.glb" camera-controls
+                            auto-rotate></model-viewer>
+                    </div>
+                    <div>
+                        <p class="base-large">Unfortunately couldn't get a .glb for my speaker, so slippers it is!</p>
+                        <a href="#" class="button">Button</a>
+                    </div>
+                </div>
+
+        </section>
+        <section>
+            <div class="grid-half">
+                <h2>People I See</h2>
+                <div>
+                    <img src="assets/Elijah.png">
+                    <p class="base-large">Elijah</p>
+                    <img src="assets/Cam.png">
+                    <p class="base-large">Cam</p>
+                    <img src="assets/Law.png">
+                    <p class="base-large">Law</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="red">
+            <div class="wrapper">
+
+                <h2>Places I Am</h2>
+                <iframe src="https://www.google.com/maps/d/embed?mid=1zy7a7n7JmSf-oxENs_wKOY6IlZjWc48&ehbc=2E312F"
+                    width="640" height="480"></iframe>
+            </div>
+        </section>
+
+        <section class="purple">
+            <div class="wrapper">
+                <h2>Things I Hear</h2>
+                <p class="meta">808s</p>
+                <audio controls>
+                    <source src="assests/vinso.mp3" type="audio/mp3">
+                </audio>
+                <p class="meta">clap</p>
+                <audio controls>
+                    <source src="assests/district.mp3" type="audio/mp3">
+                </audio>
+                <p class="meta">hihat</p>
+                <audio controls>
+                    <source src="assests/delete.mp3" type="audio/mp3">
+                </audio>
+            </div>
+        </section>
+
+
+    </main>
+    <footer></footer>
+
+
+</body>
+
+</html>
